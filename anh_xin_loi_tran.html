@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anh xin lỗi Trân 💖</title>
+  <style>
+    :root {
+      --accent1: #ff6b81;
+      --accent2: #ffb86b;
+      --bg1: #0f172a;
+      --bg2: #1a0b2e;
+      --text: #e6eef8;
+    }
+    * { box-sizing: border-box; margin:0; padding:0 }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: var(--text);
+      background: radial-gradient(circle at top left, #ff6b8144, transparent 70%),
+                  radial-gradient(circle at bottom right, #ffb86b33, transparent 70%),
+                  linear-gradient(180deg,var(--bg1),var(--bg2));
+    }
+
+    /* background stars */
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top:0;left:0;
+      z-index:0;
+      overflow:hidden;
+    }
+    .stars span {
+      position:absolute;
+      background:white;
+      border-radius:50%;
+      opacity:0.8;
+      animation: twinkle 4s infinite ease-in-out alternate;
+    }
+    @keyframes twinkle {
+      from {opacity:0.2; transform:scale(0.8);}
+      to {opacity:1; transform:scale(1.2);}
+    }
+
+    .card {
+      z-index:1;
+      max-width: 920px;
+      width:96%;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px) saturate(140%);
+      border-radius:20px;
+      padding:32px;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:24px;
+      border:1px solid rgba(255,255,255,0.08);
+      box-shadow:0 10px 40px rgba(0,0,0,0.6);
+    }
+
+    h1 {
+      font-size: clamp(32px,4vw,52px);
+      background: linear-gradient(90deg,var(--accent1),var(--accent2));
+      -webkit-background-clip:text;
+      color:transparent;
+      animation: fadeIn 2s ease-out forwards;
+      margin-bottom:12px;
+    }
+    @keyframes fadeIn {
+      from {opacity:0; transform: translateY(20px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+
+    p.lead {
+      font-size: 18px;
+      color: rgba(255,255,255,0.9);
+      line-height:1.6;
+      animation: fadeIn 2.5s ease-out forwards;
+    }
+
+    .apology-box {
+      margin-top:20px;
+      padding:18px;
+      border-radius:12px;
+      background: rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+      animation: fadeIn 3s ease forwards;
+    }
+
+    .heart {
+      width:100px;height:100px;
+      border-radius:20px;
+      display:flex;align-items:center;justify-content:center;
+      margin:auto;
+      background: linear-gradient(135deg,#ff6b81,#ffb86b);
+      box-shadow:0 0 30px rgba(255,107,129,0.6);
+      animation: beat 1.3s infinite ease-in-out;
+    }
+    .heart svg { fill:white; }
+    @keyframes beat {
+      0%,100% { transform:scale(1);}
+      30% { transform:scale(1.15);}
+      60% { transform:scale(0.95);}
+    }
+
+    .btn {
+      display:inline-block;
+      margin:8px;
+      padding:12px 20px;
+      border-radius:12px;
+      border:none;
+      font-weight:600;
+      cursor:pointer;
+      font-size:16px;
+      color:white;
+      background: linear-gradient(90deg,var(--accent1),var(--accent2));
+      position:relative;
+      overflow:hidden;
+    }
+    .btn::after {
+      content:"";
+      position:absolute;
+      top:0;left:-100%;
+      width:100%;height:100%;
+      background: rgba(255,255,255,0.3);
+      transform:skewX(-20deg);
+      transition: all .5s;
+    }
+    .btn:hover::after {
+      left:120%;
+    }
+
+    .btn.ghost {
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.4);
+    }
+
+    #response { margin-top:12px; min-height:20px; }
+
+    /* confetti */
+    .confetti{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:99;}
+    .confetti .c{position:absolute;font-size:20px;will-change:transform;}
+  </style>
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="confetti" id="confetti"></div>
+
+  <main class="card">
+    <section>
+      <h1>Anh xin lỗi, Trân 💖</h1>
+      <p class="lead">Trân à, anh biết anh đã khiến em buồn vì những lời nặng nề.  
+      Anh thật sự cảm thấy mình có rất nhiều lỗi và cần fix. Xin em cho anh cơ hội để bù đắp,  
+      để được yêu thương và trân trọng em nhiều hơn nữa.</p>
+
+      <div class="apology-box">
+        <p><strong>Lý do:</strong> Anh đã nóng giận và để lời nói làm em tổn thương. Anh xin lỗi.</p>
+        <p><strong>Anh hứa sẽ:</strong></p>
+        <ul>
+          <li>Luôn kiềm chế cảm xúc, không để em buồn nữa.</li>
+          <li>Lắng nghe em bằng cả trái tim.</li>
+          <li>Yêu em nhiều hơn mỗi ngày. 💕</li>
+        </ul>
+      </div>
+    </section>
+
+    <aside style="text-align:center">
+      <div class="heart">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="60" height="60">
+          <path d="M12 21s-7.5-4.35-9.5-7.5C.9 9.82 4.5 5 8.5 5c2.08 0 3.5 1.46 3.5 1.46S14.42 5 16.5 5C20.5 5 24.1 9.82 21.5 13.5 19.5 16.65 12 21 12 21z"/>
+        </svg>
+      </div>
+      <button class="btn" id="accept">Chấp nhận lời xin lỗi</button>
+      <button class="btn ghost" id="later">Cần thời gian</button>
+      <p id="response"></p>
+    </aside>
+  </main>
+
+  <audio id="bgm" autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c0c45f46b0.mp3?filename=romantic-background-music-110058.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // generate stars
+    const stars=document.getElementById('stars');
+    for(let i=0;i<80;i++){
+      const s=document.createElement('span');
+      const size=Math.random()*3+1;
+      s.style.width=size+'px';
+      s.style.height=size+'px';
+      s.style.top=Math.random()*100+'%';
+      s.style.left=Math.random()*100+'%';
+      s.style.animationDuration=(2+Math.random()*4)+'s';
+      stars.appendChild(s);
+    }
+
+    // confetti hearts
+    function makeConfetti(){
+      const container=document.getElementById('confetti');
+      const emojis=['💖','✨','💕','🌸','❤️'];
+      for(let i=0;i<25;i++){
+        const el=document.createElement('div');
+        el.className='c';
+        el.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+        el.style.left=Math.random()*100+'vw';
+        el.style.top='-10px';
+        el.style.fontSize=(20+Math.random()*20)+'px';
+        container.appendChild(el);
+        const fall=Math.random()*3000+3000;
+        el.animate([
+          {transform:`translateY(0) rotate(0deg)`},
+          {transform:`translateY(${window.innerHeight+100}px) rotate(${Math.random()*720}deg)`}],
+          {duration:fall,iterations:1,easing:'ease-out'});
+        setTimeout(()=>el.remove(),fall);
+      }
+    }
+
+    document.getElementById('accept').addEventListener('click',()=>{
+      makeConfetti();
+      const res=document.getElementById('response');
+      res.textContent="Cảm ơn người thương của anh. Anh hứa sẽ thay đổi và thương em nhiều hơn. 💖";
+      res.style.color="white";
+    });
+
+    document.getElementById('later').addEventListener('click',()=>{
+      const res=document.getElementById('response');
+      res.textContent="Anh hiểu, anh sẽ chờ đợi và cố gắng khắc phục.";
+      res.style.color="rgba(255,255,255,0.8)";
+    });
+  </script>
+</body>
+</html>
